@@ -1,0 +1,7 @@
+TEAM INFORMATION 
+NAME                USN              ROLL NO         TEAM NO
+K M ARPITHA         01FE26BBT006     1406              06  
+AFIYA A MITHAIGAR   01FE26BBT041     1439              06 
+SNEHA CHINIWALAR    01FE26BBT003     1403              06 
+RAKSHA BANAKAR      01FE26BBT037     1458              06 
+SUDEEP ANGADI       01FE26BBT029     1428              06
